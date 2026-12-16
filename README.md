@@ -18,7 +18,6 @@ The demo sleeps after about 15 minutes without visitors, so the first visit can 
 - **Covers the rest of the job.** Work orders, a what-if simulator, risk projection, key figures (OEE, MTBF, MTTR), reports and a Georgian or English interface.
 
 ![Issue page, in Georgian](demo-backup/06-issue-page-summary-first.png)
-
 ## How it is built
 
 | Part | Technology |
